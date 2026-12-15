@@ -11,7 +11,7 @@ int main() {
     cout << "User: " << user->getName() << " is active." << endl;
 
     // User searches for restaurants by location
-    vector<Restaurant*> restaurantList = tomato->searchRestaurants("Delhi");
+    vector<Restraunt*> restaurantList = tomato->searchRestaurants("Delhi");
 
     if (restaurantList.empty()) {
         cout << "No restaurants found!" << endl;
